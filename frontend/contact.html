@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Yummy</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("yummyTheme"))||"dark"}catch(e){}</script>
+</head>
+<body>
+<div id="loader" class="loader hide" role="status" aria-label="Loading"><span class="spinner"></span></div>
+<div id="siteHeader"></div>
+<main class="container">
+    <div class="page-head">
+        <h1>Talk to us</h1>
+        <p>Problem with an order or a restaurant you want on Yummy? Send a message and we reply within two days.</p>
+    </div>
+    <div class="form-wrap" style="padding-top:1rem">
+        <div class="form-card wide">
+            <form id="contactForm" novalidate>
+                <div class="field-row">
+                    <div class="field">
+                        <label for="cName">Name</label>
+                        <input class="input" id="cName" type="text" autocomplete="name">
+                        <div class="field-error" id="cNameErr"></div>
+                    </div>
+                    <div class="field">
+                        <label for="cEmail">Email</label>
+                        <input class="input" id="cEmail" type="email" autocomplete="email">
+                        <div class="field-error" id="cEmailErr"></div>
+                    </div>
+                </div>
+                <div class="field">
+                    <label for="cPhone">Mobile number</label>
+                    <input class="input" id="cPhone" type="tel" placeholder="01012345678" autocomplete="tel">
+                    <div class="field-error" id="cPhoneErr"></div>
+                </div>
+                <div class="field">
+                    <label for="cMessage">Message</label>
+                    <textarea class="input" id="cMessage"></textarea>
+                    <div class="field-error" id="cMessageErr"></div>
+                </div>
+                <div class="form-msg" id="formMsg" role="alert"></div>
+                <button class="btn btn-fill" type="submit">Send message</button>
+            </form>
+        </div>
+    </div>
+</main>
+<div id="siteFooter"></div>
+<script src="js/common.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in | Yummy</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("yummyTheme"))||"dark"}catch(e){}</script>
+</head>
+<body>
+<div id="loader" class="loader hide" role="status" aria-label="Loading"><span class="spinner"></span></div>
+<div id="siteHeader"></div>
+<main class="container form-wrap">
+    <div class="form-card">
+        <h1>Welcome back</h1>
+        <p class="sub">Sign in to place orders and track them.</p>
+        <form id="authForm" novalidate>
+            <div class="field">
+                <label for="authEmail">Email</label>
+                <input class="input" id="authEmail" type="email" placeholder="you@example.com" autocomplete="email">
+                <div class="field-error" id="authEmailErr"></div>
+            </div>
+            <div class="field">
+                <label for="authPassword">Password</label>
+                <input class="input" id="authPassword" type="password" placeholder="Your password" autocomplete="current-password">
+                <div class="field-error" id="authPasswordErr"></div>
+            </div>
+            <div class="form-msg" id="formMsg" role="alert"></div>
+            <button class="btn btn-fill btn-block" type="submit">Sign in</button>
+        </form>
+        <p class="form-foot">New here? <a id="switchLink" href="register.html">Create an account</a></p>
+    </div>
+</main>
+<div id="siteFooter"></div>
+<script src="js/common.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

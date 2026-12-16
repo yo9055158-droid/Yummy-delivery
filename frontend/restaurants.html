@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurants | Yummy</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("yummyTheme"))||"dark"}catch(e){}</script>
+</head>
+<body>
+<div id="loader" class="loader hide" role="status" aria-label="Loading"><span class="spinner"></span></div>
+<div id="siteHeader"></div>
+<main class="container">
+    <div class="page-head">
+        <h1>Restaurants in Alexandria</h1>
+        <p id="restCount">Pick a cuisine or search by name.</p>
+    </div>
+    <div class="tabs" id="chips"></div>
+    <div class="toolbar">
+        <input class="input" id="restSearch" type="search" placeholder="Search restaurants, cuisines or areas" aria-label="Search restaurants">
+        <select class="select" id="restSort" aria-label="Sort restaurants">
+            <option value="rating">Top rated</option>
+            <option value="time">Fastest delivery</option>
+            <option value="fee">Lowest delivery fee</option>
+        </select>
+    </div>
+    <div class="grid rest-grid" id="restGrid"></div>
+</main>
+<div id="siteFooter"></div>
+<script src="js/common.js"></script>
+<script src="js/data.js"></script>
+<script src="js/restaurants.js"></script>
+</body>
+</html>

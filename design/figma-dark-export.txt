@@ -1,0 +1,4953 @@
+/* Dark Theme */
+
+position: relative;
+width: 1280px;
+height: 4888px;
+
+background: #23262D;
+
+
+/* Frame 6 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 3px;
+
+position: absolute;
+width: 519px;
+height: 220px;
+left: 677px;
+top: 885px;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 519px;
+height: 220px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 31px;
+/* or 196% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #F5F5F5;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 10 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 9px;
+
+position: absolute;
+width: 1139px;
+height: 139px;
+left: calc(50% - 1139px/2 - 0.5px);
+top: 1975px;
+
+
+
+/* Frame 7 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 7px;
+
+width: 278px;
+height: 139px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 59 */
+
+width: 36px;
+height: 36px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Layer_1 */
+
+position: absolute;
+width: 36px;
+height: 36px;
+left: 121px;
+top: 0px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 2.22%;
+right: 2.22%;
+top: 4.87%;
+bottom: 4.87%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.58%;
+right: 20.58%;
+top: 73%;
+bottom: 14.8%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 2.22%;
+right: 2.22%;
+top: 64.71%;
+bottom: 29.27%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 6.31%;
+right: 6.31%;
+top: 4.87%;
+bottom: 37.56%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 81.69%;
+right: 9.33%;
+top: 73%;
+bottom: 4.87%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 67.46%;
+right: 13.67%;
+top: 41.11%;
+bottom: 49.22%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 73.2%;
+right: 13.67%;
+top: 27.42%;
+bottom: 57.67%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 54.29%;
+right: 39.44%;
+top: 12.24%;
+bottom: 69.67%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 31.03%;
+right: 54.99%;
+top: 12.24%;
+bottom: 69.64%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 18.22%;
+right: 63.4%;
+top: 47.64%;
+bottom: 37.56%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.8%;
+right: 76.91%;
+top: 57.07%;
+bottom: 37.56%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 9.33%;
+right: 81.69%;
+top: 73%;
+bottom: 4.87%;
+
+background: #FEA500;
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 39px;
+height: 39px;
+left: 119.5px;
+top: -7px;
+
+background: #EFEFEF;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 278px;
+height: 32px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 31px;
+/* identical to box height, or 196% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 231px;
+height: 57px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 19px;
+/* or 190% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 7 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 7px;
+
+width: 278px;
+height: 137px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 58 */
+
+width: 34px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 39px;
+height: 39px;
+left: 119.5px;
+top: -6px;
+
+background: #EFEFEF;
+
+
+/* Frame */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 29.03%;
+right: 61.29%;
+top: 41.94%;
+bottom: 41.94%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 62.9%;
+right: 33.87%;
+top: 38.71%;
+bottom: 54.84%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 62.9%;
+right: 33.87%;
+top: 48.39%;
+bottom: 45.16%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 62.9%;
+right: 33.87%;
+top: 58.06%;
+bottom: 35.48%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 57.33%;
+right: 38.61%;
+top: 38.61%;
+bottom: 54.56%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 56.04%;
+right: 39.9%;
+top: 48.2%;
+bottom: 44.97%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 54.74%;
+right: 41.2%;
+top: 57.79%;
+bottom: 35.38%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 67.94%;
+right: 28.14%;
+top: 38.61%;
+bottom: 54.62%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 69.01%;
+right: 27.07%;
+top: 48.23%;
+bottom: 45%;
+
+background: #FEA500;
+
+
+/* Vector */
+
+position: absolute;
+left: 70.08%;
+right: 26.01%;
+top: 57.85%;
+bottom: 35.38%;
+
+background: #FEA500;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 278px;
+height: 32px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 31px;
+/* identical to box height, or 196% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 231px;
+height: 57px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 19px;
+/* or 190% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 13 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 133px;
+
+width: 278px;
+height: 137px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 7 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 7px;
+
+width: 278px;
+height: 137px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 63 */
+
+width: 34px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 39px;
+height: 39px;
+left: 119.5px;
+top: -4px;
+
+background: #EFEFEF;
+
+
+/* Group 56 */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 48.22px;
+height: 48.22px;
+left: 115.2px;
+top: -7.42px;
+
+background: #EFEFEF;
+
+
+/* Frame */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Page-1 */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* 008---Clean-Window */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* Shape */
+
+position: absolute;
+left: 5.83%;
+right: 17.5%;
+top: 6.67%;
+bottom: 0%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 12.5%;
+right: 24.17%;
+top: 13.33%;
+bottom: 6.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 72.52%;
+top: 20.02%;
+bottom: 71.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 64.19%;
+top: 20.02%;
+bottom: 63.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 42.52%;
+top: 58.35%;
+bottom: 33.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 34.19%;
+top: 58.35%;
+bottom: 25%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 60.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 63.31%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 47.5%;
+right: 29.17%;
+top: 23.33%;
+bottom: 50%;
+
+background: #FEA500;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 278px;
+height: 32px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 31px;
+/* identical to box height, or 196% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 231px;
+height: 57px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 19px;
+/* or 190% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 8 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 7px;
+
+width: 278px;
+height: 137px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Group 64 */
+
+width: 34px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 39px;
+height: 39px;
+left: 119.5px;
+top: -2px;
+
+background: #EFEFEF;
+
+
+/* Group 56 */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 48.22px;
+height: 48.22px;
+left: 115.2px;
+top: -7.42px;
+
+background: #EFEFEF;
+
+
+/* Frame */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Page-1 */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* 008---Clean-Window */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* Shape */
+
+position: absolute;
+left: 5.83%;
+right: 17.5%;
+top: 6.67%;
+bottom: 0%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 12.5%;
+right: 24.17%;
+top: 13.33%;
+bottom: 6.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 72.52%;
+top: 20.02%;
+bottom: 71.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 64.19%;
+top: 20.02%;
+bottom: 63.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 42.52%;
+top: 58.35%;
+bottom: 33.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 34.19%;
+top: 58.35%;
+bottom: 25%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 60.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 63.31%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 47.5%;
+right: 29.17%;
+top: 23.33%;
+bottom: 50%;
+
+background: #FEA500;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 278px;
+height: 32px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 31px;
+/* identical to box height, or 196% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 231px;
+height: 57px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 19px;
+/* or 190% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 26 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 6px;
+
+position: absolute;
+width: 846px;
+height: 137px;
+left: 357px;
+top: 1748px;
+
+
+
+/* Frame 9 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 7px;
+
+width: 278px;
+height: 137px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group 60 */
+
+width: 34px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 39px;
+height: 39px;
+left: 119.5px;
+top: -1px;
+
+background: #EFEFEF;
+
+
+/* Group 56 */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 48.22px;
+height: 48.22px;
+left: 115.2px;
+top: -7.42px;
+
+background: #EFEFEF;
+
+
+/* Frame */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Page-1 */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* 008---Clean-Window */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* Shape */
+
+position: absolute;
+left: 5.83%;
+right: 17.5%;
+top: 6.67%;
+bottom: 0%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 12.5%;
+right: 24.17%;
+top: 13.33%;
+bottom: 6.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 72.52%;
+top: 20.02%;
+bottom: 71.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 64.19%;
+top: 20.02%;
+bottom: 63.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 42.52%;
+top: 58.35%;
+bottom: 33.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 34.19%;
+top: 58.35%;
+bottom: 25%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 60.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 63.31%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 47.5%;
+right: 29.17%;
+top: 23.33%;
+bottom: 50%;
+
+background: #FEA500;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 40px;
+height: 32px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 31px;
+/* identical to box height, or 196% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 231px;
+height: 57px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 19px;
+/* or 190% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 7 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 7px;
+
+width: 278px;
+height: 137px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 61 */
+
+width: 34px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 39px;
+height: 39px;
+left: 119.5px;
+top: -1px;
+
+background: #EFEFEF;
+
+
+/* Group 56 */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 48.22px;
+height: 48.22px;
+left: 115.2px;
+top: -7.42px;
+
+background: #EFEFEF;
+
+
+/* Frame */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Page-1 */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* 008---Clean-Window */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* Shape */
+
+position: absolute;
+left: 5.83%;
+right: 17.5%;
+top: 6.67%;
+bottom: 0%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 12.5%;
+right: 24.17%;
+top: 13.33%;
+bottom: 6.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 72.52%;
+top: 20.02%;
+bottom: 71.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 64.19%;
+top: 20.02%;
+bottom: 63.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 42.52%;
+top: 58.35%;
+bottom: 33.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 34.19%;
+top: 58.35%;
+bottom: 25%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 60.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 63.31%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 47.5%;
+right: 29.17%;
+top: 23.33%;
+bottom: 50%;
+
+background: #FEA500;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 278px;
+height: 32px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 31px;
+/* identical to box height, or 196% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 231px;
+height: 57px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 19px;
+/* or 190% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 8 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 7px;
+
+width: 278px;
+height: 137px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Group 62 */
+
+width: 34px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 39px;
+height: 39px;
+left: 119.5px;
+top: -1px;
+
+background: #EFEFEF;
+
+
+/* Group 56 */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+visibility: hidden;
+width: 48.22px;
+height: 48.22px;
+left: 115.2px;
+top: -7.42px;
+
+background: #EFEFEF;
+
+
+/* Frame */
+
+position: absolute;
+width: 34px;
+height: 34px;
+left: 122px;
+top: 0px;
+
+
+
+/* Page-1 */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* 008---Clean-Window */
+
+position: absolute;
+left: 5.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 0%;
+
+
+
+/* Shape */
+
+position: absolute;
+left: 5.83%;
+right: 17.5%;
+top: 6.67%;
+bottom: 0%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 12.5%;
+right: 24.17%;
+top: 13.33%;
+bottom: 6.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 72.52%;
+top: 20.02%;
+bottom: 71.67%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 19.17%;
+right: 64.19%;
+top: 20.02%;
+bottom: 63.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 42.52%;
+top: 58.35%;
+bottom: 33.33%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 49.17%;
+right: 34.19%;
+top: 58.35%;
+bottom: 25%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 60.83%;
+right: 5.8%;
+top: -0.02%;
+bottom: 63.31%;
+
+background: #FEA500;
+
+
+/* Shape */
+
+position: absolute;
+left: 47.5%;
+right: 29.17%;
+top: 23.33%;
+bottom: 50%;
+
+background: #FEA500;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 278px;
+height: 32px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 31px;
+/* identical to box height, or 196% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 231px;
+height: 57px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 19px;
+/* or 190% */
+display: flex;
+align-items: center;
+text-align: center;
+text-transform: uppercase;
+
+color: #ECECEC;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Group 4 */
+
+position: absolute;
+width: 288px;
+height: 171px;
+left: 333px;
+top: 909px;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 95px;
+height: 32px;
+left: 333px;
+top: 909px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 400;
+font-size: 17px;
+line-height: 31px;
+/* identical to box height, or 185% */
+display: flex;
+align-items: center;
+letter-spacing: 3px;
+text-transform: capitalize;
+
+color: #FFA600;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 288px;
+height: 126px;
+left: 333px;
+top: 954px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 28px;
+line-height: 42px;
+/* or 150% */
+display: flex;
+align-items: center;
+letter-spacing: -0.545568px;
+text-transform: capitalize;
+
+color: #F5F5F5;
+
+
+
+/* Group 10 */
+
+position: absolute;
+width: 622px;
+height: 81px;
+left: 590px;
+top: 2491px;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 162px;
+height: 32px;
+left: 590px;
+top: 2491px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 400;
+font-size: 17px;
+line-height: 31px;
+/* identical to box height, or 185% */
+display: flex;
+align-items: center;
+letter-spacing: 3px;
+text-transform: capitalize;
+
+color: #FFA600;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 622px;
+height: 32px;
+left: 590px;
+top: 2540px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 28px;
+line-height: 31px;
+/* identical to box height, or 112% */
+display: flex;
+align-items: center;
+text-transform: capitalize;
+
+color: #FFFFFF;
+
+
+
+/* Group 9 */
+
+position: absolute;
+width: 265px;
+height: 119.71px;
+left: 80px;
+top: 1756.29px;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 117px;
+height: 28px;
+left: 80px;
+top: 1756.29px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 400;
+font-size: 14.9172px;
+line-height: 28px;
+/* identical to box height, or 185% */
+display: flex;
+align-items: center;
+letter-spacing: 2.63245px;
+text-transform: capitalize;
+
+color: #FFA600;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 265px;
+height: 74px;
+left: 80px;
+top: 1802px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 22.8146px;
+line-height: 37px;
+/* or 162% */
+display: flex;
+align-items: center;
+letter-spacing: -0.478726px;
+text-transform: capitalize;
+
+color: #ECECEC;
+
+
+
+/* Group 11 */
+
+position: absolute;
+width: 131px;
+height: 32px;
+left: 80px;
+top: 3041px;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 131px;
+height: 32px;
+left: 80px;
+top: 3041px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 400;
+font-size: 17px;
+line-height: 31px;
+/* identical to box height, or 185% */
+display: flex;
+align-items: center;
+letter-spacing: 3px;
+text-transform: capitalize;
+
+color: #FFA600;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 302px;
+height: 32px;
+left: 80px;
+top: 3090px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 26px;
+line-height: 31px;
+/* identical to box height, or 121% */
+display: flex;
+align-items: center;
+text-transform: capitalize;
+
+color: #FFFFFF;
+
+
+
+/* Group 3 */
+
+position: absolute;
+width: 194px;
+height: 143.7px;
+left: 83px;
+top: 908px;
+
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 194px;
+height: 106.18px;
+left: 83px;
+top: 926.36px;
+
+background: #FFC964;
+
+
+/* Rectangle 3 */
+
+position: absolute;
+width: 186.02px;
+height: 99.79px;
+left: 86.99px;
+top: 929.56px;
+
+background: #23262D;
+
+
+/* Rectangle 4 */
+
+position: absolute;
+width: 75.05px;
+height: 35.13px;
+left: 142.88px;
+top: 908px;
+
+background: #23262D;
+
+
+/* Rectangle 5 */
+
+position: absolute;
+width: 75.05px;
+height: 35.13px;
+left: 142.88px;
+top: 1016.58px;
+
+background: #23262D;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 49.5px;
+height: 51.09px;
+left: 106.95px;
+top: 950.31px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 700;
+font-size: 43.9095px;
+line-height: 27px;
+/* or 62% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 90px;
+height: 36px;
+left: 169.22px;
+top: 963.09px;
+
+font-family: 'Old Standard TT';
+font-style: normal;
+font-weight: 400;
+font-size: 16.5981px;
+line-height: 18px;
+/* or 107% */
+display: flex;
+align-items: center;
+letter-spacing: -0.309546px;
+text-transform: lowercase;
+
+color: #FFFFFF;
+
+
+
+/* Group 7 */
+
+position: absolute;
+width: 254px;
+height: 373px;
+left: 75px;
+top: 1263px;
+
+
+
+/* image */
+
+position: absolute;
+width: 254px;
+height: 373px;
+left: 75px;
+top: 1263px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(image);
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 71px;
+height: 32px;
+left: 167px;
+top: 1433px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 31px;
+/* identical to box height, or 157% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+
+/* Group 6 */
+
+position: absolute;
+width: 254px;
+height: 373px;
+left: 367px;
+top: 1263px;
+
+
+
+/* image */
+
+position: absolute;
+width: 254px;
+height: 373px;
+left: 367px;
+top: 1263px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), linear-gradient(181.03deg, rgba(0, 0, 0, 0.162) 16.31%, rgba(255, 255, 255, 0) 50.03%, rgba(0, 0, 0, 0.2) 81.15%), url(image);
+
+
+/* image */
+
+position: absolute;
+width: 254px;
+height: 373px;
+left: 367px;
+top: 1263px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(image);
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 40px;
+height: 32px;
+left: 474px;
+top: 1433px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 31px;
+/* identical to box height, or 157% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+
+/* Group 5 */
+
+position: absolute;
+width: 254px;
+height: 373px;
+left: 659px;
+top: 1263px;
+
+
+
+/* image */
+
+position: absolute;
+width: 254px;
+height: 373px;
+left: 659px;
+top: 1263px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.38), rgba(0, 0, 0, 0.38)), url(image);
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 66px;
+height: 32px;
+left: 753px;
+top: 1433px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 31px;
+/* identical to box height, or 157% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+
+/* Group 8 */
+
+position: absolute;
+width: 254px;
+height: 373px;
+left: 951px;
+top: 1263px;
+
+
+
+/* image */
+
+position: absolute;
+width: 254px;
+height: 373px;
+left: 951px;
+top: 1263px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url(image);
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 65px;
+height: 32px;
+left: 1045px;
+top: 1433px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 31px;
+/* identical to box height, or 157% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+
+/* Frame 27 */
+
+position: absolute;
+width: 471px;
+height: 438px;
+left: 70px;
+top: 2491px;
+
+
+
+/* image */
+
+position: absolute;
+width: 471px;
+height: 438px;
+left: 0px;
+top: 0px;
+
+background: url(image);
+
+
+/* Frame 11 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 10px 11px;
+gap: 10px;
+
+position: absolute;
+width: 622px;
+height: 52px;
+left: 588px;
+top: 2596px;
+
+background: rgba(255, 255, 255, 0.09);
+
+
+/* Frame 16 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 0px 13px;
+gap: 268px;
+
+width: 591px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* What amenities are included? */
+
+width: 208px;
+height: 32px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 31px;
+/* identical to box height, or 209% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame */
+
+width: 23px;
+height: 23px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 17.19%;
+right: 17.21%;
+top: 31.24%;
+bottom: 31.25%;
+
+background: #FFFFFF;
+
+
+/* Frame 15 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 10px 11px;
+gap: 10px;
+
+position: absolute;
+width: 622px;
+height: 52px;
+left: 588px;
+top: 2668px;
+
+background: rgba(255, 255, 255, 0.09);
+
+
+/* Frame 16 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 0px 13px;
+gap: 268px;
+
+width: 591px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Is breakfast included? */
+
+width: 154px;
+height: 32px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 31px;
+/* identical to box height, or 209% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame */
+
+width: 23px;
+height: 23px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 17.19%;
+right: 17.21%;
+top: 31.24%;
+bottom: 31.25%;
+
+background: #FFFFFF;
+
+
+/* Frame 16 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 10px 11px;
+gap: 10px;
+
+position: absolute;
+width: 622px;
+height: 52px;
+left: 588px;
+top: 2740px;
+
+background: rgba(255, 255, 255, 0.09);
+
+
+/* Frame 16 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 0px 13px;
+gap: 268px;
+
+width: 591px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Are pets allowed? */
+
+width: 124px;
+height: 32px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 31px;
+/* identical to box height, or 209% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame */
+
+width: 23px;
+height: 23px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 17.19%;
+right: 17.21%;
+top: 31.24%;
+bottom: 31.25%;
+
+background: #FFFFFF;
+
+
+/* Frame 17 */
+
+position: absolute;
+width: 622px;
+height: 117px;
+left: 588px;
+top: 2812px;
+
+background: rgba(255, 255, 255, 0.09);
+
+
+/* Frame 16 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+padding: 0px 13px;
+gap: 268px;
+
+position: absolute;
+width: 591px;
+height: 32px;
+left: 11px;
+top: 10px;
+
+
+
+/* How can I book? */
+
+width: 113px;
+height: 32px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 31px;
+/* identical to box height, or 209% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame */
+
+width: 23px;
+height: 23px;
+
+transform: rotate(-90deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 31.24%;
+right: 3.16%;
+top: 17.21%;
+bottom: 45.28%;
+
+background: #FFFFFF;
+transform: rotate(-90deg);
+
+
+/* Booking is easy through our website or mobile app. Simply choose your dates, select your stay, and complete the reservation process */
+
+position: absolute;
+width: 558px;
+height: 44px;
+left: 24px;
+top: 51px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 22px;
+/* or 169% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #B6B6B6;
+
+
+
+/* Frame 14 */
+
+position: absolute;
+width: 542px;
+height: 229px;
+left: 80px;
+top: 3146px;
+
+background: rgba(255, 255, 255, 0.24);
+
+
+/* image 14 */
+
+position: absolute;
+width: 542px;
+height: 229px;
+left: 0px;
+top: 0px;
+
+background: url(image);
+
+
+/* Frame 22 */
+
+position: absolute;
+width: 384.09px;
+height: 221.02px;
+left: 18.56px;
+top: 27.83px;
+
+
+
+/* Frame 21 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 25.98px;
+
+position: absolute;
+width: 259.62px;
+height: 92.18px;
+left: 0px;
+top: 0px;
+
+
+
+/* Frame 15 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 22.27px;
+
+width: 74.22px;
+height: 74.22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 7 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 74.22px;
+height: 74.22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 2 */
+
+box-sizing: border-box;
+
+width: 74.22px;
+height: 74.22px;
+
+background: url(.png);
+border: 1.85552px solid #F0F0F0;
+filter: drop-shadow(0px 7.42207px 7.42207px rgba(0, 0, 0, 0.08));
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 7.42px;
+
+width: 159.42px;
+height: 92.18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Stephen */
+
+width: 102px;
+height: 28px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 700;
+font-size: 24.83px;
+line-height: 28px;
+/* identical to box height, or 112% */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 17 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 22.27px;
+
+width: 159.42px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 16 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 7.42px;
+
+width: 159.42px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Local Guide */
+
+width: 77px;
+height: 28px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 400;
+font-size: 13.9164px;
+line-height: 28px;
+/* identical to box height, or 200% */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* 27 reviews */
+
+width: 75px;
+height: 28px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 700;
+font-size: 14.8441px;
+line-height: 28px;
+/* identical to box height, or 187% */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 20 */
+
+width: 145.66px;
+height: 21.34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 4 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 77px;
+height: 15.4px;
+left: 0px;
+top: 0px;
+
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* 6 months ago */
+
+position: absolute;
+width: 73.29px;
+height: 21.34px;
+left: 87.21px;
+top: -4.64px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 11.1331px;
+line-height: 28px;
+/* or 250% */
+
+color: #FFFFFF;
+
+
+
+/* The service was impeccable, the amenities were top-notch, and the room was incredibly comfortable */
+
+position: absolute;
+width: 384.09px;
+height: 60px;
+left: 100.44px;
+top: 110.17px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 400;
+font-size: 14.41px;
+line-height: 30px;
+/* or 208% */
+
+color: #FFFFFF;
+
+
+
+/* Group 54 */
+
+position: absolute;
+width: 43px;
+height: 43px;
+left: 479px;
+top: 20px;
+
+
+
+/* Rectangle 12 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 43px;
+height: 43px;
+left: 479px;
+top: 20px;
+
+background: #FFFFFF;
+border-width: 0px 0px 0.671144px 0.671144px;
+border-style: solid;
+border-color: #EAEAEA;
+border-radius: 21.5px;
+
+
+/* Group 12 */
+
+position: absolute;
+width: 22.44px;
+height: 22.44px;
+left: 489px;
+top: 30px;
+
+
+
+/* Google__G__Logo 1 */
+
+position: absolute;
+width: 22.44px;
+height: 22.44px;
+left: 489px;
+top: 30px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 6%;
+top: 41.67%;
+bottom: 15.25%;
+
+background: #4285F4;
+
+
+/* Vector */
+
+position: absolute;
+left: 9.08%;
+right: 19.67%;
+top: 58.75%;
+bottom: 4.17%;
+
+background: #34A853;
+
+
+/* Vector */
+
+position: absolute;
+left: 4.17%;
+right: 75.67%;
+top: 29.46%;
+bottom: 29.46%;
+
+background: #FBBC05;
+
+
+/* Vector */
+
+position: absolute;
+left: 9.08%;
+right: 19.33%;
+top: 4.17%;
+bottom: 58.71%;
+
+background: #EA4335;
+
+
+/* Vector */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Frame 18 */
+
+position: absolute;
+width: 542px;
+height: 229px;
+left: 658px;
+top: 3146px;
+
+background: rgba(255, 255, 255, 0.24);
+
+
+/* image 14 */
+
+position: absolute;
+width: 542px;
+height: 229px;
+left: 0px;
+top: 0px;
+
+background: url(image);
+
+
+/* Frame 22 */
+
+position: absolute;
+width: 384.09px;
+height: 221.02px;
+left: 18.56px;
+top: 27.83px;
+
+
+
+/* Frame 21 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 25.98px;
+
+position: absolute;
+width: 259.62px;
+height: 92.18px;
+left: 0px;
+top: 0px;
+
+
+
+/* Frame 15 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 22.27px;
+
+width: 74.22px;
+height: 75px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 7 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+width: 74.22px;
+height: 75px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 4 */
+
+box-sizing: border-box;
+
+width: 74.22px;
+height: 75px;
+
+background: url(.png);
+border: 2px solid #C6C6C6;
+filter: drop-shadow(0px 8px 8px rgba(0, 0, 0, 0.08));
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 7.42px;
+
+width: 159.42px;
+height: 92.18px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Robert */
+
+width: 83px;
+height: 28px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 700;
+font-size: 24.83px;
+line-height: 28px;
+/* identical to box height, or 112% */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 17 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 22.27px;
+
+width: 159.42px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 16 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 7.42px;
+
+width: 159.42px;
+height: 28px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Local Guide */
+
+width: 77px;
+height: 28px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 400;
+font-size: 13.9164px;
+line-height: 28px;
+/* identical to box height, or 200% */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* 27 reviews */
+
+width: 75px;
+height: 28px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 700;
+font-size: 14.8441px;
+line-height: 28px;
+/* identical to box height, or 187% */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 20 */
+
+width: 145.66px;
+height: 21.34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 4 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 77px;
+height: 15.4px;
+left: 0px;
+top: 0px;
+
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* Star */
+
+width: 15.4px;
+height: 15.4px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Star 1 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #FEA500;
+border-radius: 0.550028px;
+
+
+/* 6 months ago */
+
+position: absolute;
+width: 73.29px;
+height: 21.34px;
+left: 87.21px;
+top: -4.64px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 11.1331px;
+line-height: 28px;
+/* or 250% */
+
+color: #FFFFFF;
+
+
+
+/* The attention to detail in the rooms and the welcoming atmosphere made my stay memorable. */
+
+position: absolute;
+width: 384.09px;
+height: 60px;
+left: 100.44px;
+top: 108.17px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 500;
+font-size: 14.41px;
+line-height: 30px;
+/* or 208% */
+
+color: #FFFFFF;
+
+
+
+/* Group 55 */
+
+position: absolute;
+width: 43px;
+height: 43px;
+left: 479px;
+top: 20px;
+
+
+
+/* Rectangle 12 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 43px;
+height: 43px;
+left: 479px;
+top: 20px;
+
+background: #FFFFFF;
+border-width: 0px 0px 0.671144px 0.671144px;
+border-style: solid;
+border-color: #EAEAEA;
+border-radius: 21.5px;
+
+
+/* Group 12 */
+
+position: absolute;
+width: 22.44px;
+height: 22.44px;
+left: 489px;
+top: 30px;
+
+
+
+/* Google__G__Logo 1 */
+
+position: absolute;
+width: 22.44px;
+height: 22.44px;
+left: 489px;
+top: 30px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 50%;
+right: 6%;
+top: 41.67%;
+bottom: 15.25%;
+
+background: #4285F4;
+
+
+/* Vector */
+
+position: absolute;
+left: 9.08%;
+right: 19.67%;
+top: 58.75%;
+bottom: 4.17%;
+
+background: #34A853;
+
+
+/* Vector */
+
+position: absolute;
+left: 4.17%;
+right: 75.67%;
+top: 29.46%;
+bottom: 29.46%;
+
+background: #FBBC05;
+
+
+/* Vector */
+
+position: absolute;
+left: 9.08%;
+right: 19.33%;
+top: 4.17%;
+bottom: 58.71%;
+
+background: #EA4335;
+
+
+/* Vector */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Frame 23 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+position: absolute;
+width: 100px;
+height: 11px;
+left: calc(50% - 100px/2 - 0.5px);
+top: 3417px;
+
+
+
+/* Ellipse 5 */
+
+width: 11px;
+height: 11px;
+
+background: rgba(255, 255, 255, 0.21);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ellipse 6 */
+
+width: 11px;
+height: 11px;
+
+background: rgba(255, 255, 255, 0.21);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 13 */
+
+width: 37px;
+height: 11px;
+
+background: #FFFFFF;
+border-radius: 5.5px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Ellipse 8 */
+
+width: 11px;
+height: 11px;
+
+background: rgba(255, 255, 255, 0.21);
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* image */
+
+position: absolute;
+width: 1280px;
+height: 785px;
+left: 0px;
+top: 0px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url(image.png);
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 878px;
+height: 236px;
+left: 59px;
+top: 289px;
+
+background: radial-gradient(52.28% 52.28% at 26.14% 50%, rgba(0, 0, 0, 0.0986) 25.5%, rgba(89, 92, 94, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+
+
+/* Frame 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 52.06px;
+
+position: absolute;
+width: 563.26px;
+height: 26px;
+left: 295px;
+top: 58px;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 54px;
+height: 26px;
+
+font-family: 'EB Garamond';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 25px;
+/* identical to box height, or 115% */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: -0.441878px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 63px;
+height: 26px;
+
+font-family: 'EB Garamond';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 25px;
+/* identical to box height, or 115% */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: -0.441878px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 76px;
+height: 26px;
+
+font-family: 'EB Garamond';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 25px;
+/* identical to box height, or 115% */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: -0.441878px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 89px;
+height: 26px;
+
+font-family: 'EB Garamond';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 25px;
+/* identical to box height, or 115% */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: -0.441878px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 73px;
+height: 26px;
+
+font-family: 'EB Garamond';
+font-style: normal;
+font-weight: 400;
+font-size: 22px;
+line-height: 25px;
+/* identical to box height, or 115% */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: -0.441878px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Frame 5 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+gap: 24px;
+
+position: absolute;
+width: 99px;
+height: 42px;
+left: calc(50% - 99px/2 + 531.5px);
+top: 54px;
+
+background: #FFFFFF;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 67px;
+height: 26px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 600;
+font-size: 15px;
+line-height: 25px;
+/* identical to box height, or 169% */
+display: flex;
+align-items: center;
+text-align: center;
+letter-spacing: -0.441878px;
+
+color: #23262D;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 1042px;
+height: 31px;
+left: calc(50% - 1042px/2);
+top: 337px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 42px;
+line-height: 30px;
+/* or 71% */
+display: flex;
+align-items: center;
+letter-spacing: 1px;
+text-transform: capitalize;
+
+color: #FFFFFF;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 961px;
+height: 39px;
+left: calc(50% - 961px/2 - 0.5px);
+top: 398px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 500;
+font-size: 21px;
+line-height: 38px;
+/* identical to box height, or 183% */
+display: flex;
+align-items: center;
+letter-spacing: 1px;
+text-transform: capitalize;
+
+color: #FFFFFF;
+
+opacity: 0.92;
+
+
+/* Line 2 */
+
+position: absolute;
+width: 1162px;
+height: 0px;
+left: calc(50% - 1162px/2);
+top: 134px;
+
+border: 1px solid rgba(255, 255, 255, 0.14);
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 1120px;
+height: 54px;
+left: 80px;
+top: 3609px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 27px;
+/* or 169% */
+display: flex;
+align-items: center;
+text-transform: lowercase;
+
+color: #FFFFFF;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 452px;
+height: 32px;
+left: 80px;
+top: 3557px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 26px;
+line-height: 31px;
+/* identical to box height, or 121% */
+display: flex;
+align-items: center;
+text-transform: capitalize;
+
+color: #FFFFFF;
+
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 143px;
+height: 32px;
+left: 80px;
+top: 3508px;
+
+font-family: 'Raleway';
+font-style: normal;
+font-weight: 400;
+font-size: 17px;
+line-height: 31px;
+/* identical to box height, or 185% */
+display: flex;
+align-items: center;
+letter-spacing: 3px;
+text-transform: capitalize;
+
+color: #FFA600;
+
+
+
+/* Line 3 */
+
+position: absolute;
+visibility: hidden;
+width: 1351px;
+height: 0px;
+left: calc(50% - 1351px/2 - 0.5px);
+top: 4174px;
+
+border: 1px solid rgba(255, 255, 255, 0.26);
+
+
+/* Rectangle 15 */
+
+position: absolute;
+width: 1056px;
+height: 222px;
+left: calc(50% - 1056px/2);
+top: 4446px;
+
+background: rgba(255, 255, 255, 0.1);
+border-radius: 10px;
+
+
+/* Frame 24 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+gap: 24px;
+
+position: absolute;
+width: 350px;
+height: 42px;
+left: calc(50% - 350px/2 + 310.5px);
+top: 4508px;
+
+background: #FFFFFF;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+width: 318px;
+height: 26px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 600;
+font-size: 15px;
+line-height: 25px;
+/* identical to box height, or 169% */
+display: flex;
+align-items: center;
+text-align: center;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 506px;
+height: 66px;
+left: 168px;
+top: 4496px;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 600;
+font-size: 16px;
+line-height: 33px;
+/* or 206% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+
+/* _x33_8-Award_symbol */
+
+position: absolute;
+left: 35.94%;
+right: 59.63%;
+top: 51.53%;
+bottom: 47.5%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 35.94%;
+right: 59.63%;
+top: 51.53%;
+bottom: 47.5%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 38.87%;
+right: 59.63%;
+top: 51.53%;
+bottom: 47.5%;
+
+background: rgba(255, 255, 255, 0.57);
+
+
+/* Vector */
+
+position: absolute;
+left: 35.94%;
+right: 62.56%;
+top: 51.53%;
+bottom: 47.5%;
+
+background: rgba(255, 255, 255, 0.57);
+
+
+/* Vector */
+
+position: absolute;
+left: 37.16%;
+right: 60.85%;
+top: 51.77%;
+bottom: 47.74%;
+
+background: rgba(255, 255, 255, 0.57);
+
+
+/* Frame */
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 1115px;
+top: 3080px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 9.38%;
+right: 9.38%;
+top: 9.38%;
+bottom: 9.38%;
+
+background: #FFFFFF;
+
+
+/* Frame */
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 1165px;
+top: 3080px;
+
+transform: rotate(-180deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 9.38%;
+right: 9.38%;
+top: 9.38%;
+bottom: 9.38%;
+
+background: #FFFFFF;
+transform: rotate(-180deg);
+
+
+/* Group 53 */
+
+position: absolute;
+width: 2180px;
+height: 545px;
+left: -344px;
+top: 3782px;
+
+
+
+/* Line 4 */
+
+position: absolute;
+width: 1133px;
+height: 0px;
+left: 67px;
+top: 4161px;
+
+border: 1px solid #FFFFFF;
+
+
+/* image */
+
+position: absolute;
+width: 663px;
+height: 467px;
+left: 1173px;
+top: 3845px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(image);
+
+
+/* image */
+
+position: absolute;
+width: 663px;
+height: 467px;
+left: 398px;
+top: 3782px;
+
+background: url(image);
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 262px;
+height: 67px;
+left: 247px;
+top: 3889px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 48px;
+line-height: 19px;
+/* or 40% */
+display: flex;
+align-items: center;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+
+/* image */
+
+position: absolute;
+width: 451px;
+height: 317px;
+left: -344px;
+top: 4010px;
+
+background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), url(image);
+
+
+/* Rectangle 31 */
+
+position: absolute;
+width: 29px;
+height: 7px;
+left: 304px;
+top: 4157px;
+
+background: #FFFFFF;
+
+
+/* Heading 2 → Best Offer on Our Rooms */
+
+position: absolute;
+width: 159px;
+height: 63px;
+left: 126px;
+top: 4229px;
+
+font-family: 'Roslindale';
+font-style: normal;
+font-weight: 700;
+font-size: 26px;
+line-height: 31px;
+/* or 121% */
+display: flex;
+align-items: center;
+text-transform: capitalize;
+
+color: rgba(255, 255, 255, 0.56);
+
+
+
+/* Group 51 */
+
+position: absolute;
+width: 1280px;
+height: 276px;
+left: 0px;
+top: 4612px;
+
+
+
+/* Rectangle 14 */
+
+position: absolute;
+width: 1280px;
+height: 276px;
+left: 0px;
+top: 4612px;
+
+background: #FFFFFF;
+
+
+/* Rectangle 30 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 98.22%;
+bottom: 0%;
+
+background: #23262D;
+
+
+/* Group 48 */
+
+position: absolute;
+left: 84.58%;
+right: 4.69%;
+top: 98.69%;
+bottom: 0.47%;
+
+
+
+/* Group 42 */
+
+position: absolute;
+left: 84.58%;
+right: 12.24%;
+top: 98.69%;
+bottom: 0.47%;
+
+
+
+/* Ellipse 17 */
+
+position: absolute;
+left: 84.58%;
+right: 12.24%;
+top: 98.69%;
+bottom: 0.47%;
+
+background: #FFFFFF;
+
+
+/* Frame */
+
+position: absolute;
+left: 85.53%;
+right: 13.19%;
+top: 98.94%;
+bottom: 0.72%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 6.25%;
+right: 6.25%;
+top: 0%;
+bottom: 12.5%;
+
+background: #23262D;
+
+
+/* Group 43 */
+
+position: absolute;
+left: 88.35%;
+right: 8.46%;
+top: 98.69%;
+bottom: 0.47%;
+
+
+
+/* Ellipse 18 */
+
+position: absolute;
+left: 88.35%;
+right: 8.46%;
+top: 98.69%;
+bottom: 0.47%;
+
+background: #FFFFFF;
+
+
+/* Frame */
+
+position: absolute;
+left: 89.18%;
+right: 9.25%;
+top: 98.9%;
+bottom: 0.69%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 6.24%;
+right: 6.21%;
+top: 6.22%;
+bottom: 6.25%;
+
+background: #23262D;
+
+
+/* Group 44 */
+
+position: absolute;
+left: 92.13%;
+right: 4.69%;
+top: 98.69%;
+bottom: 0.47%;
+
+
+
+/* Ellipse 18 */
+
+position: absolute;
+left: 92.13%;
+right: 4.69%;
+top: 98.69%;
+bottom: 0.47%;
+
+background: #FFFFFF;
+
+
+/* © 2024 Premium stays website template. All Rights Reserved. */
+
+position: absolute;
+left: 5.47%;
+right: 50.78%;
+top: 98.85%;
+bottom: 0.59%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 20px;
+line-height: 27px;
+
+color: #CFCFCF;
+
+
+
+/* Home */
+
+position: absolute;
+left: 25.08%;
+right: 71.48%;
+top: 95.13%;
+bottom: 4.42%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* LOGO */
+
+position: absolute;
+left: 5.47%;
+right: 85.86%;
+top: 95.74%;
+bottom: 3.17%;
+
+font-family: 'Playfair Display SC';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 53px;
+
+color: #393C42;
+
+
+
+/* Services */
+
+position: absolute;
+left: 25.08%;
+right: 69.92%;
+top: 96.07%;
+bottom: 3.48%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* About Us */
+
+position: absolute;
+left: 25.08%;
+right: 69.61%;
+top: 97.01%;
+bottom: 2.54%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* Contact Us */
+
+position: absolute;
+left: 37.81%;
+right: 55.62%;
+top: 95.13%;
+bottom: 4.42%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* 570 055777 */
+
+position: absolute;
+left: 54.14%;
+right: 39.3%;
+top: 96.07%;
+bottom: 3.48%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* Locations */
+
+position: absolute;
+left: 37.81%;
+right: 56.48%;
+top: 96.07%;
+bottom: 3.48%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* Japan, Chuodori */
+
+position: absolute;
+left: 54.14%;
+right: 36.48%;
+top: 97.01%;
+bottom: 2.54%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* Privacy policy */
+
+position: absolute;
+left: 37.81%;
+right: 54.38%;
+top: 97.01%;
+bottom: 2.54%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* Contact Info */
+
+position: absolute;
+left: 52.58%;
+right: 39.77%;
+top: 95.13%;
+bottom: 4.42%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* enteremail1@gmail.com */
+
+position: absolute;
+left: 78.59%;
+right: 7.73%;
+top: 95.13%;
+bottom: 4.42%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* enteremail2@gmail.com */
+
+position: absolute;
+left: 78.59%;
+right: 7.5%;
+top: 96.07%;
+bottom: 3.48%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* enteremail3@gmail.com */
+
+position: absolute;
+left: 78.59%;
+right: 7.5%;
+top: 97.01%;
+bottom: 2.54%;
+
+font-family: 'Manrope';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 22px;
+/* identical to box height */
+
+color: #393C42;
+
+
+
+/* Frame */
+
+position: absolute;
+width: 20.13px;
+height: 20.13px;
+left: 1190px;
+top: 4835px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 23.22%;
+right: 23.22%;
+top: 0%;
+bottom: 0%;
+
+background: #000000;
+
+
+/* Frame */
+
+position: absolute;
+width: 16px;
+height: 16px;
+left: 670px;
+top: 4699px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.47%;
+right: 12.5%;
+top: 12.51%;
+bottom: 12.47%;
+
+background: #393C42;
+
+
+/* Frame */
+
+position: absolute;
+width: 12px;
+height: 12px;
+left: 672px;
+top: 4746px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0.26%;
+
+background: #393C42;
+
+
+/* Rectangle 32 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 302px;
+top: 4659px;
+
+background: #393C42;
+
+
+/* Rectangle 35 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 465px;
+top: 4659px;
+
+background: #393C42;
+
+
+/* Rectangle 38 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 987px;
+top: 4659px;
+
+background: #393C42;
+
+
+/* Rectangle 33 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 302px;
+top: 4705px;
+
+background: #393C42;
+
+
+/* Rectangle 36 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 465px;
+top: 4705px;
+
+background: #393C42;
+
+
+/* Rectangle 39 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 987px;
+top: 4705px;
+
+background: #393C42;
+
+
+/* Rectangle 34 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 302px;
+top: 4751px;
+
+background: #393C42;
+
+
+/* Rectangle 37 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 465px;
+top: 4751px;
+
+background: #393C42;
+
+
+/* Rectangle 40 */
+
+position: absolute;
+width: 4px;
+height: 4px;
+left: 987px;
+top: 4751px;
+
+background: #393C42;
+
+
+/* Frame */
+
+position: absolute;
+width: 23px;
+height: 23px;
+left: calc(50% - 23px/2 + 0.5px);
+top: 728px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 17.19%;
+right: 17.21%;
+top: 31.24%;
+bottom: 31.25%;
+
+background: #FFFFFF;
+
+
+/* LOGO */
+
+position: absolute;
+left: 4.61%;
+right: 86.72%;
+top: 0.92%;
+bottom: 98%;
+
+font-family: 'Playfair Display SC';
+font-style: normal;
+font-weight: 400;
+font-size: 40px;
+line-height: 53px;
+
+color: #FFFFFF;
+

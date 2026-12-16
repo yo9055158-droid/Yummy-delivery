@@ -1,0 +1,4 @@
+const mongoose = require('mongoose');
+const meal = new mongoose.Schema({name:{type:String,required:true,trim:true,maxlength:120},price:{type:Number,required:true,min:1,max:100000},thumb:{type:String,default:'/images/food/default.svg'}},{_id:true});
+const schema = new mongoose.Schema({name:{type:String,required:true,trim:true,maxlength:100},cuisine:{type:String,required:true,trim:true,maxlength:60},rating:{type:Number,required:true,min:0,max:5},time:{type:String,required:true,match:/^\d{1,3}-\d{1,3}$/},fee:{type:Number,required:true,min:0,max:10000},min:{type:Number,required:true,min:0,max:100000},area:{type:String,required:true,trim:true,maxlength:80},cover:{type:String,default:'/images/food/default.svg'},menu:{type:[meal],validate:[v=>v.length>0,'At least one dish is required']}},{timestamps:true});
+module.exports=mongoose.model('Restaurant',schema);

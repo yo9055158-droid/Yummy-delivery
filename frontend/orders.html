@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My orders | Yummy</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("yummyTheme"))||"dark"}catch(e){}</script>
+</head>
+<body>
+<div id="loader" class="loader hide" role="status" aria-label="Loading"><span class="spinner"></span></div>
+<div id="siteHeader"></div>
+<main class="container">
+    <div class="page-head"><h1>My orders</h1><p>Open an order to see where it is now.</p></div>
+    <div id="ordersBox" style="padding-bottom:3rem"></div>
+</main>
+<div id="siteFooter"></div>
+<script src="js/common.js"></script>
+<script src="js/data.js"></script>
+<script src="js/orders.js"></script>
+</body>
+</html>

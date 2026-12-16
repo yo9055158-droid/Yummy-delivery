@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yummy | Food delivery in Alexandria</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=EB+Garamond:wght@400;600&family=Raleway:wght@400;500;700&family=Playfair+Display+SC&display=swap">
+<link rel="stylesheet" href="css/all.min.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/figma-home.css">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('yummyTheme'))||'light'}catch(e){}</script>
+</head>
+<body class="figma-home">
+<div id="loader" class="loader hide" role="status" aria-label="Loading"><span class="spinner"></span></div>
+<div class="figma-frame" id="figmaFrame">
+<main>
+<section class="f-hero" aria-labelledby="heroTitle">
+  <div id="siteHeader"></div>
+  <h1 id="heroTitle">Discover Your Next Favourite Meal</h1>
+  <p class="f-hero-sub">Fresh flavours, favourite restaurants and effortless delivery in Alexandria.</p>
+  <a class="f-down" href="#intro" aria-label="Discover more"><i class="fa-solid fa-chevron-down"></i></a>
+</section>
+<section id="intro" class="f-intro" aria-label="About Yummy">
+  <div class="f-emblem"><i class="fa-solid fa-utensils"></i><span>YUMMY</span><small>FOOD DELIVERY</small></div>
+  <span class="f-kicker f-intro-k">About Us</span><h2 class="f-intro-h">Great Food.<br>Delivered To<br>Your Door.</h2>
+  <p class="f-intro-p">Discover local favourites and exciting new flavours with Yummy. From a quick lunch to a family dinner, explore restaurants across Alexandria, choose your meal and enjoy a convenient ordering experience. All your cravings, one destination.</p>
+</section>
+<section class="f-cards" aria-label="Top rated restaurants" id="topRest"><p class="f-loading">Loading restaurants…</p></section>
+<section class="f-services" aria-label="Our services">
+  <span class="f-kicker f-service-k">Our Services</span><h2 class="f-service-h">Everything You Need<br>For A Perfect Meal</h2>
+  <div class="f-feature-row f-row-one">
+    <article><i class="fa-solid fa-utensils"></i><h3>Fresh Meals</h3><p>Explore dishes prepared by local restaurants.</p></article>
+    <article><i class="fa-solid fa-motorcycle"></i><h3>Fast Delivery</h3><p>Find meals with convenient delivery estimates.</p></article>
+    <article><i class="fa-solid fa-location-dot"></i><h3>Order Tracking</h3><p>Follow each step from preparation to delivery.</p></article>
+  </div>
+  <div class="f-feature-row f-row-two">
+    <article><i class="fa-solid fa-bell-concierge"></i><h3>Local Favourites</h3><p>Discover restaurants in your neighbourhood.</p></article>
+    <article><i class="fa-solid fa-list-check"></i><h3>Varied Menus</h3><p>Choose from a wide range of cuisines and dishes.</p></article>
+    <article><i class="fa-solid fa-wallet"></i><h3>Clear Prices</h3><p>Review the total before confirming your order.</p></article>
+    <article><i class="fa-solid fa-cart-shopping"></i><h3>Easy Ordering</h3><p>Add your favourites to your cart in a few clicks.</p></article>
+  </div>
+  <div class="f-feature-row f-row-three">
+    <article><i class="fa-solid fa-tag"></i><h3>Offers</h3><p>Apply available promo codes at checkout.</p></article>
+    <article><i class="fa-solid fa-clock-rotate-left"></i><h3>Order History</h3><p>View the meals you have ordered before.</p></article>
+    <article><i class="fa-solid fa-user"></i><h3>Your Account</h3><p>Sign in to keep your orders in one place.</p></article>
+    <article><i class="fa-solid fa-headset"></i><h3>Contact Us</h3><p>Send us your questions through our contact form.</p></article>
+  </div>
+</section>
+<section class="f-faq" aria-label="Frequently asked questions">
+  <img class="f-faq-img" src="images/food/italian.svg" alt="Illustrated pizza meal">
+  <span class="f-kicker f-faq-k">Frequently Asked</span><h2 class="f-faq-h">Questions About Ordering</h2>
+  <div class="f-faq-list">
+    <details><summary>What cuisines are available?</summary><p>Browse the restaurant listing and filter by cuisine.</p></details>
+    <details><summary>How can I track my order?</summary><p>Sign in and open My Orders to view the tracking page.</p></details>
+    <details><summary>How do I pay for my order?</summary><p>The course demo uses cash on delivery; no payment is collected.</p></details>
+    <details open><summary>How do I place an order?</summary><p>Choose a restaurant, add dishes to your cart and complete checkout with your delivery information.</p></details>
+  </div>
+</section>
+<section class="f-reviews" aria-label="Illustrative customer feedback">
+  <span class="f-kicker f-review-k">Testimonials</span><h2 class="f-review-h">What Customers Say</h2>
+  <div class="f-review-arrows"><button id="reviewPrev" aria-label="Previous review">❮</button><button id="reviewNext" aria-label="Next review">❯</button></div>
+  <div id="reviews" class="f-review-cards"></div><div id="reviewDots" class="f-dots" aria-label="Review position"></div>
+</section>
+<section class="f-gallery" aria-label="Discover our menu">
+  <span class="f-kicker f-gallery-k">Our Gallery</span><h2 class="f-gallery-h">Explore The Flavours Of Yummy</h2><p class="f-gallery-p">Discover a variety of cuisines and find your next favourite dish. Explore restaurant menus and choose a meal that suits every occasion.</p>
+  <div class="f-gallery-left" id="galleryLeft"></div><div class="f-gallery-main" id="galleryMain"></div><div class="f-gallery-right" id="galleryRight"></div>
+  <div class="f-gallery-title" id="galleryTitle">Discover</div><div class="f-gallery-line"></div><div class="f-gallery-marker"></div>
+  <a class="f-gallery-link" href="restaurants.html">Explore<br>Our Menu</a>
+  <div class="f-gallery-controls"><button id="galleryPrev" aria-label="Previous restaurant">❮</button><button id="galleryNext" aria-label="Next restaurant">❯</button></div>
+</section>
+<section class="f-cta" aria-label="Browse restaurants"><p>Ready for something delicious?<br>Find your next favourite meal with Yummy.</p><a href="restaurants.html">Explore All Restaurants</a></section>
+</main>
+<footer class="f-footer" aria-label="Footer">
+  <a class="f-footer-logo" href="index.html">Yummy</a>
+  <nav class="f-footer-links f-footer-one" aria-label="Main links"><a href="index.html">Home</a><a href="restaurants.html">Restaurants</a><a href="about.html">About Us</a></nav>
+  <nav class="f-footer-links f-footer-two" aria-label="Account links"><a href="contact.html">Contact Us</a><a href="orders.html">My Orders</a><a href="manage.html">Manage</a></nav>
+  <div class="f-footer-contact"><strong>Contact Info</strong><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact form</a><span><i class="fa-solid fa-location-dot"></i> Alexandria, Egypt</span></div>
+  <nav class="f-footer-links f-footer-three" aria-label="More links"><a href="login.html">Sign In</a><a href="register.html">Register</a><a href="cart.html">Your Cart</a></nav>
+  <div class="f-bottom"><span>© 2026 Yummy Delivery. Course demonstration.</span><a href="contact.html" aria-label="Contact"><i class="fa-solid fa-envelope"></i></a><a href="restaurants.html" aria-label="Restaurants"><i class="fa-solid fa-utensils"></i></a><a href="cart.html" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i></a></div>
+</footer>
+</div>
+<script src="js/common.js"></script><script src="js/data.js"></script><script src="js/home.js"></script>
+</body></html>

@@ -1,0 +1,227 @@
+[
+  {
+    "_id": "6b201817c26dabba519f54a5",
+    "name": "Koshary Corner",
+    "cover": "/images/food/egyptian.svg",
+    "menu": [
+      {
+        "name": "Classic Koshary",
+        "price": 65,
+        "thumb": "/images/food/egyptian.svg",
+        "_id": "6b201817c26dabba519f54a6"
+      },
+      {
+        "name": "Spicy Koshary",
+        "price": 75,
+        "thumb": "/images/food/egyptian.svg",
+        "_id": "6b201817c26dabba519f54a7"
+      },
+      {
+        "name": "Rice Pudding",
+        "price": 35,
+        "thumb": "/images/food/egyptian.svg",
+        "_id": "6b201817c26dabba519f54a8"
+      }
+    ]
+  },
+  {
+    "_id": "6b201817c26dabba519f54ab",
+    "name": "Pasta Piazza",
+    "cover": "/images/food/italian.svg",
+    "menu": [
+      {
+        "name": "Margherita Pizza",
+        "price": 145,
+        "thumb": "/images/food/italian.svg",
+        "_id": "6b201817c26dabba519f54ac"
+      },
+      {
+        "name": "Penne Alfredo",
+        "price": 135,
+        "thumb": "/images/food/italian.svg",
+        "_id": "6b201817c26dabba519f54ad"
+      },
+      {
+        "name": "Spaghetti Bolognese",
+        "price": 155,
+        "thumb": "/images/food/italian.svg",
+        "_id": "6b201817c26dabba519f54ae"
+      }
+    ]
+  },
+  {
+    "_id": "6b201817c26dabba519f54bd",
+    "name": "Taco Loco",
+    "cover": "/images/food/mexican.svg",
+    "menu": [
+      {
+        "name": "Beef Tacos",
+        "price": 120,
+        "thumb": "/images/food/mexican.svg",
+        "_id": "6b201817c26dabba519f54be"
+      },
+      {
+        "name": "Chicken Burrito",
+        "price": 145,
+        "thumb": "/images/food/mexican.svg",
+        "_id": "6b201817c26dabba519f54bf"
+      },
+      {
+        "name": "Nachos",
+        "price": 75,
+        "thumb": "/images/food/mexican.svg",
+        "_id": "6b201817c26dabba519f54c0"
+      }
+    ]
+  },
+  {
+    "_id": "6b201817c26dabba519f54c3",
+    "name": "Tagine Palace",
+    "cover": "/images/food/moroccan.svg",
+    "menu": [
+      {
+        "name": "Chicken Tagine",
+        "price": 170,
+        "thumb": "/images/food/moroccan.svg",
+        "_id": "6b201817c26dabba519f54c4"
+      },
+      {
+        "name": "Lamb Couscous",
+        "price": 210,
+        "thumb": "/images/food/moroccan.svg",
+        "_id": "6b201817c26dabba519f54c5"
+      },
+      {
+        "name": "Harira Soup",
+        "price": 65,
+        "thumb": "/images/food/moroccan.svg",
+        "_id": "6b201817c26dabba519f54c6"
+      }
+    ]
+  },
+  {
+    "_id": "6b201817c26dabba519f54c9",
+    "name": "Wok Express",
+    "cover": "/images/food/chinese.svg",
+    "menu": [
+      {
+        "name": "Chicken Chow Mein",
+        "price": 135,
+        "thumb": "/images/food/chinese.svg",
+        "_id": "6b201817c26dabba519f54ca"
+      },
+      {
+        "name": "Vegetable Fried Rice",
+        "price": 95,
+        "thumb": "/images/food/chinese.svg",
+        "_id": "6b201817c26dabba519f54cb"
+      },
+      {
+        "name": "Spring Rolls",
+        "price": 60,
+        "thumb": "/images/food/chinese.svg",
+        "_id": "6b201817c26dabba519f54cc"
+      }
+    ]
+  },
+  {
+    "_id": "6b201817c26dabba519f54cf",
+    "name": "Sweet Spot",
+    "cover": "/images/food/desserts.svg",
+    "menu": [
+      {
+        "name": "Chocolate Brownie",
+        "price": 75,
+        "thumb": "/images/food/desserts.svg",
+        "_id": "6b201817c26dabba519f54d0"
+      },
+      {
+        "name": "Lotus Cheesecake",
+        "price": 110,
+        "thumb": "/images/food/desserts.svg",
+        "_id": "6b201817c26dabba519f54d1"
+      },
+      {
+        "name": "Berry Waffle",
+        "price": 95,
+        "thumb": "/images/food/desserts.svg",
+        "_id": "6b201817c26dabba519f54d2"
+      }
+    ]
+  },
+  {
+    "_id": "6b201817c26dabba519f54db",
+    "name": "Sea Breeze",
+    "cover": "/images/food/seafood.svg",
+    "menu": [
+      {
+        "name": "Grilled Fish",
+        "price": 220,
+        "thumb": "/images/food/seafood.svg",
+        "_id": "6b201817c26dabba519f54dc"
+      },
+      {
+        "name": "Shrimp Rice",
+        "price": 190,
+        "thumb": "/images/food/seafood.svg",
+        "_id": "6b201817c26dabba519f54dd"
+      },
+      {
+        "name": "Calamari Rings",
+        "price": 150,
+        "thumb": "/images/food/seafood.svg",
+        "_id": "6b201817c26dabba519f54de"
+      }
+    ]
+  },
+  {
+    "_id": "6b201817c26dabba519f54e1",
+    "name": "Green Bowl",
+    "cover": "/images/food/healthy.svg",
+    "menu": [
+      {
+        "name": "Chicken Salad",
+        "price": 125,
+        "thumb": "/images/food/healthy.svg",
+        "_id": "6b201817c26dabba519f54e2"
+      },
+      {
+        "name": "Falafel Bowl",
+        "price": 95,
+        "thumb": "/images/food/healthy.svg",
+        "_id": "6b201817c26dabba519f54e3"
+      },
+      {
+        "name": "Greek Salad",
+        "price": 85,
+        "thumb": "/images/food/healthy.svg",
+        "_id": "6b201817c26dabba519f54e4"
+      }
+    ]
+  },
+  {
+    "_id": "6b201817c26dabba519f54e7",
+    "name": "Breakfast Club",
+    "cover": "/images/food/breakfast.svg",
+    "menu": [
+      {
+        "name": "Ful and Falafel",
+        "price": 55,
+        "thumb": "/images/food/breakfast.svg",
+        "_id": "6b201817c26dabba519f54e8"
+      },
+      {
+        "name": "Egg Sandwich",
+        "price": 60,
+        "thumb": "/images/food/breakfast.svg",
+        "_id": "6b201817c26dabba519f54e9"
+      },
+      {
+        "name": "Pancakes",
+        "price": 95,
+        "thumb": "/images/food/breakfast.svg",
+        "_id": "6b201817c26dabba519f54ea"
+      }
+    ]
+  }
+]
